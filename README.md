@@ -1,6 +1,6 @@
 ## Hi, I'm Takeshi Sodeyama
 
-- Founder @ **DeploAI** — AI Coding Agent 前提の 0→1 プロダクト開発 / FDE・技術顧問
+- Founder @ [**DeploAI**](https://www.deploai.co.jp) — AI Coding Agent 前提の 0→1 プロダクト開発 / FDE・技術顧問
 - Ex-Co-Founder / CTO (7y) → VPoE (2.5y) @ **BizteX** — 日本初のクラウドRPA SaaS立ち上げ・数千社規模へ拡大
 - Ex-Engineer / PM / GM @ Ariel Network / Works Applications — エンタープライズ導入PJ・営業支援を長年担当
 - Strength: 設計・実装だけでなく、**FDE / 営業支援（プリセールス） / 導入プロジェクト推進**まで顧客と直接向き合って進めるのが得意
@@ -11,6 +11,7 @@
 
 - X: [@tsodeyama](https://x.com/tsodeyama)
 - Zenn: [zenn.dev/sodeyama](https://zenn.dev/sodeyama)
+- Company: [www.deploai.co.jp](https://www.deploai.co.jp)
 
 ### 👀 Some Cool Stuff to Explore
 
