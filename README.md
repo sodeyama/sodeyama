@@ -2,14 +2,14 @@
 
 - Founder @ [**DeploAI**](https://www.deploai.co.jp) — AI Coding Agent 前提の 0→1 プロダクト開発 / FDE・技術顧問
 - Ex-Co-Founder / CTO (7y) → VPoE (2.5y) @ **BizteX** — 日本初のクラウドRPA SaaS立ち上げ・数千社規模へ拡大
-- Ex-Engineer / PM / GM @ Ariel Network / Works Applications — エンタープライズ導入PJ・営業支援を長年担当
+- Ex-Engineer / PM / GM @ Ariel Network / Works Applications — 開発者向けプロダクト開発、エンタープライズ向け開発・導入PJ・営業支援を長年担当
 - Strength: 設計・実装だけでなく、**FDE / 営業支援（プリセールス） / 導入プロジェクト推進**まで顧客と直接向き合って進めるのが得意
 - Hobby: 2006年から自作している i486 OS ([`sodex`](https://github.com/sodeyama/sodex)) を、2026年に拡張中（framebuffer端末・日本語IME・vi・SSH・TLS・独自言語・LLM Agent まで動く）
 - Recent interests: AI Coding Agents, Formal Math ([`Lean 4`](https://github.com/sodeyama/lean-proof-lens)), Terminal Rendering ([`terminal-math`](https://github.com/sodeyama/terminal-math)), Custom Keyboards
 
 ### 📮 How to Reach Me
 
-- X: [@tsodeyama](https://x.com/tsodeyama)
+- X: [@tsodeyama](https://x.com/tsodeyama)（お仕事の依頼・ご相談はDMまでお気軽にどうぞ）
 - Zenn: [zenn.dev/sodeyama](https://zenn.dev/sodeyama)
 - Company: [www.deploai.co.jp](https://www.deploai.co.jp)
 
