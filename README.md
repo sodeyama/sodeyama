@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/sodeyama/sodex">
+    <img src="./assets/sodex-boot.svg" alt="sodex OS boot terminal" width="100%" />
+  </a>
+</p>
+
 ## Hi, I'm Takeshi Sodeyama
 
 - Founder @ [**DeploAI**](https://www.deploai.co.jp) — AI Coding Agent 前提の 0→1 プロダクト開発 / FDE・技術顧問
