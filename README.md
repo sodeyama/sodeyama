@@ -10,6 +10,7 @@
 ### 📮 How to Reach Me
 
 - X: [@tsodeyama](https://x.com/tsodeyama)
+- Zenn: [zenn.dev/sodeyama](https://zenn.dev/sodeyama)
 
 ### 👀 Some Cool Stuff to Explore
 
