@@ -11,6 +11,8 @@
 - Ex-Engineer / PM / GM @ Ariel Network / Works Applications — 開発者向けプロダクト開発、エンタープライズ向け開発・導入PJ・営業支援を長年担当
 - Strength: 設計・実装だけでなく、**FDE / 営業支援（プリセールス） / 導入プロジェクト推進**まで顧客と直接向き合って進めるのが得意
 - Hobby: 2006年から自作している i486 OS ([`sodex`](https://github.com/sodeyama/sodex)) を、2026年に拡張中（framebuffer端末・日本語IME・vi・SSH・TLS・独自言語・LLM Agent まで動く）
+  - **M5Stack Tab5** — sodex を RISC-V に移植。実機で日本語入力や SSH が使える
+  - **StackChan** — 話しかけると声で答えてくれる AI ペット「すーちゃん」を開発中
 - Recent interests: AI Coding Agents, Formal Math ([`Lean 4`](https://github.com/sodeyama/lean-proof-lens)), Terminal Rendering ([`terminal-math`](https://github.com/sodeyama/terminal-math)), Custom Keyboards
 
 ### 📮 How to Reach Me
